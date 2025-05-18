@@ -1,0 +1,32 @@
+@import 'tailwindcss';
+
+:root {
+  --mimo-primary: #FF6900;
+  --mimo-secondary: #7C3AED;
+  --mimo-accent: #06B6D4;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl shadow-2xl;
+  }
+  .mimo-gradient {
+    @apply bg-gradient-to-r from-orange-500 via-purple-500 to-cyan-500;
+  }
+  .streaming-dot {
+    @apply inline-block w-2 h-2 rounded-full bg-green-400 animate-pulse;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-float { animation: float 3s ease-in-out infinite; }
